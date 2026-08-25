@@ -46,6 +46,17 @@ export const metadata: Metadata = {
     description: "Discover Paarv in Modinagar, a premium destination for weddings, banquets, celebrations and memorable events.",
     images: ["/Images/16.jpeg"],
   },
+  icons: {
+    icon: [
+      { url: '/favicon/favicon.ico' },
+      { url: '/favicon/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+      { url: '/favicon/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+    ],
+    apple: [
+      { url: '/favicon/apple-touch-icon.png' },
+    ],
+  },
+  manifest: '/favicon/site.webmanifest',
   robots: {
     index: true,
     follow: true,
